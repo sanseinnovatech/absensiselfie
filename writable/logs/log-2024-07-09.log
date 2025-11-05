@@ -1,0 +1,65 @@
+CRITICAL - 2024-07-09 16:46:25 --> Error: Class "CI_Controller" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 2.
+ 1 SYSTEMPATH\Router\AutoRouter.php(147): include_once()
+ 2 SYSTEMPATH\Router\Router.php(563): CodeIgniter\Router\AutoRouter->getRoute('admin', 'GET')
+ 3 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->autoRoute('admin')
+ 4 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('admin')
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\absensiselfimahasiswa\\public\\index.php')
+CRITICAL - 2024-07-09 16:46:26 --> Error: Class "CI_Controller" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 2.
+ 1 SYSTEMPATH\Router\AutoRouter.php(147): include_once()
+ 2 SYSTEMPATH\Router\Router.php(563): CodeIgniter\Router\AutoRouter->getRoute('admin', 'GET')
+ 3 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->autoRoute('admin')
+ 4 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('admin')
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\absensiselfimahasiswa\\public\\index.php')
+CRITICAL - 2024-07-09 16:47:02 --> Error: Class "CI_Controller" not found
+[Method: GET, Route: admin/dashboard]
+in APPPATH\Controllers\Admin.php on line 2.
+ 1 SYSTEMPATH\Router\AutoRouter.php(147): include_once()
+ 2 SYSTEMPATH\Router\Router.php(563): CodeIgniter\Router\AutoRouter->getRoute('admin/dashboard', 'GET')
+ 3 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->autoRoute('admin/dashboard')
+ 4 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('admin/dashboard')
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\absensiselfimahasiswa\\public\\index.php')
+CRITICAL - 2024-07-09 16:52:54 --> Error: Class "CI_Controller" not found
+[Method: GET, Route: admin/dashboard]
+in APPPATH\Controllers\Admin.php on line 2.
+ 1 SYSTEMPATH\Router\AutoRouter.php(147): include_once()
+ 2 SYSTEMPATH\Router\Router.php(563): CodeIgniter\Router\AutoRouter->getRoute('admin/dashboard', 'GET')
+ 3 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->autoRoute('admin/dashboard')
+ 4 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('admin/dashboard')
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\absensiselfimahasiswa\\public\\index.php')
+CRITICAL - 2024-07-09 16:55:22 --> Error: Class "CI_Controller" not found
+[Method: GET, Route: admin/dashboard]
+in APPPATH\Controllers\Admin.php on line 2.
+ 1 SYSTEMPATH\Router\AutoRouter.php(147): include_once()
+ 2 SYSTEMPATH\Router\Router.php(563): CodeIgniter\Router\AutoRouter->getRoute('admin/dashboard', 'GET')
+ 3 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->autoRoute('admin/dashboard')
+ 4 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('admin/dashboard')
+ 5 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\absensiselfimahasiswa\\public\\index.php')
